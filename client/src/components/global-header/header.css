@@ -1,0 +1,43 @@
+.global-header {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.global-header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.global-header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.global-header ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.global-header li {
+    margin-left: 2rem;
+}
+
+.global-header a {
+    text-decoration: none;
+    color: #34495e;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.global-header a:hover {
+    color: #3498db;
+}

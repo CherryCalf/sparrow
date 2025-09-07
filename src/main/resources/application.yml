@@ -1,0 +1,18 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /sparrow
+spring:
+  application:
+    name: sparrow
+  datasource:
+    url: jdbc:mysql://localhost:3306/sparrow_db
+    username: sparrow_user
+    password: sparrow_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    # 禁用 Spring Boot 默认的静态资源映射，防止与我们的配置冲突
+logging:
+  level:
+    root: debug
